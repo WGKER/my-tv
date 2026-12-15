@@ -3,10 +3,6 @@ name: Release MyTV APK
 on:
   # 开启两种触发方式：手动触发 + 推送到 main/master 分支自动触发
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - master
 
 jobs:
   build:
